@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Studio Work Showcase</title>
+  <style>
+    body {
+      font-family: 'Helvetica Neue', sans-serif;
+      margin: 0;
+      background: #f9f9f9;
+      padding: 2rem;
+    }
+
+    .gallery {
+      max-width: 1000px;
+      margin: auto;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 2rem;
+    }
+
+    .work-card {
+      background: white;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+      overflow: hidden;
+      transition: transform 0.2s ease;
+    }
+
+    .work-card:hover {
+      transform: translateY(-5px);
+    }
+
+    .work-card img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    .work-content {
+      padding: 1rem;
+    }
+
+    .work-title {
+      margin: 0 0 0.5rem;
+      font-size: 1.2rem;
+      color: #222;
+    }
+
+    .work-description {
+      font-size: 0.95rem;
+      color: #555;
+    }
+
+    .work-link {
+      display: inline-block;
+      margin-top: 0.5rem;
+      font-size: 0.9rem;
+      color: #0077cc;
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+
+  <h1 style="text-align:center;">My Studio Work</h1>
+
+  <div class="gallery">
+
+    <div class="work-card">
+      <img src="drawing_emotion.jpg" alt="Drawing Emotion Analysis">
+      <div class="work-content">
+        <h2 class="work-title">Drawing Emotion Analyzer</h2>
+        <p class="work-description">A system that tracks how my emotional state influences my drawing in real time.</p>
+        <a class="work-link" href="drawing_emotion_project.html">View Project</a>
+      </div>
+    </div>
+
+    <div class="work-card">
+      <img src="poster_series.jpg" alt="Who Carves Our Life Poster">
+      <div class="work-content">
+        <h2 class="work-title">"Who Carves Our Life?" Posters</h2>
+        <p class="work-description">Three-poster series exploring fate and control through a wooden model figure.</p>
+        <a class="work-link" href="who_carves_poster.html">View Project</a>
+      </div>
+    </div>
+
+    <div class="work-card">
+      <img src="sun_mao.jpg" alt="Sun Mao Structure">
+      <div class="work-content">
+        <h2 class="work-title">Sun Mao Sculpture</h2>
+        <p class="work-description">A reflection on my cultural identity and physical resilience using traditional joinery.</p>
+        <a class="work-link" href="sun_mao_structure.html">View Project</a>
+      </div>
+    </div>
+
+    <div class="work-card">
+      <img src="new_year_screen.jpg" alt="Chinese New Year Screen">
+      <div class="work-content">
+        <h2 class="work-title">Chinese New Year Blessing Screen</h2>
+        <p class="work-description">Interactive digital piece with flowing blessing words in Chinese.</p>
+        <a class="work-link" href="chinese_new_year_screen.html">View Project</a>
+      </div>
+    </div>
+
+  </div>
+
+</body>
+</html>
