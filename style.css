@@ -87,6 +87,11 @@ div.sticky {
    background-image: url('https://cdn.glitch.global/06fec3ca-fa86-47bb-aa2b-2df1218344a6/Untitled_Artwork%206.png?v=1741435511389'); /* 统一背景 */
  background-size: 400px 400px; /* 背景图片大小 */
 }
+#tip4{
+   background-image: url('https://cdn.glitch.global/06fec3ca-fa86-47bb-aa2b-2df1218344a6/Untitled_Artwork%206.png?v=1741435511389'); /* 统一背景 */
+ background-size: 400px 400px; /* 背景图片大小 */
+}
+
     /* 一级菜单（总） */
     .level1 {
       color: white;
