@@ -1,0 +1,57 @@
+<style>
+    body {
+      font-family: 'Helvetica Neue', sans-serif;
+      margin: 0;
+      background: #f9f9f9;
+      padding: 2rem;
+    }
+
+    .gallery {
+      max-width: 1000px;
+      margin: auto;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 2rem;
+    }
+
+    .work-card {
+      background: white;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+      overflow: hidden;
+      transition: transform 0.2s ease;
+    }
+
+    .work-card:hover {
+      transform: translateY(-5px);
+    }
+
+    .work-card img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    .work-content {
+      padding: 1rem;
+    }
+
+    .work-title {
+      margin: 0 0 0.5rem;
+      font-size: 1.2rem;
+      color: #222222;
+    }
+
+    .work-description {
+      font-size: 0.95rem;
+      color: #555555;
+    }
+
+    .work-link {
+      display: inline-block;
+      margin-top: 0.5rem;
+      font-size: 0.9rem;
+      color: #0077cc;
+      text-decoration: none;
+    }
+  
