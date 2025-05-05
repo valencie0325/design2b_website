@@ -1,9 +1,9 @@
 
+  
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
   <meta charset="UTF-8">
-  
   <title>not so still life</title>
   <link rel="stylesheet" href="style.css" type="text/css" />
   <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
@@ -20,13 +20,12 @@
 
     .scene {
       position: relative;
-      width: 400px;
-      height: 300px;
-      background-color: #f0f0f0;
+      width: 600px;
+      height: 400px;
+      background-color: lightblue;
       border: 2px solid #ccc;
-      border-radius: 12px;
-      box-shadow: inset 0 0 30px rgba(0,0,0,0.1);
-    }
+      border-radius: 0px;
+      
 
     .table {
       position: absolute;
@@ -40,8 +39,7 @@
     .lamp-base {
       position: absolute;
       bottom: 80px;
-      left: 50%;
-      transform: translateX(-50%);
+      left: 100px;
       width: 20px;
       height: 60px;
       background-color: #444;
@@ -50,8 +48,7 @@
     .lamp-shade {
       position: absolute;
       bottom: 140px;
-      left: 50%;
-      transform: translateX(-50%);
+      left: 85px;
       width: 60px;
       height: 40px;
       background-color: #666;
@@ -64,19 +61,68 @@
       background-color: #ffd700 !important;
       box-shadow: 0 10px 30px 10px rgba(255, 215, 0, 0.5);
     }
+
+    .computer {
+      position: absolute;
+      bottom: 120px;
+      left: 250px;
+      width: 80px;
+      height: 60px;
+      background-color: #333;
+      border: 4px solid #222;
+      cursor: pointer;
+      transition: background-color 0.3s, box-shadow 0.3s;
+    }
+
+    .screen-on {
+      background-color: #00ffcc !important;
+      box-shadow: 0 0 20px #00ffcc;
+    }
+
+    .chair {
+      position: absolute;
+      bottom: 0;
+      left: 180px;
+      width: 80px;
+      height: 100px;
+      background-color: #444;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: transform 0.4s ease;
+    }
+
+    .chair-move {
+      transform: translateY(-20px);
+    }
   </style>
 </head>
 <body>
 
 <div class="scene">
   <div class="table"></div>
+
+  <!-- Lamp -->
   <div class="lamp-base"></div>
   <div class="lamp-shade" id="lamp"></div>
+
+  <!-- Computer -->
+  <div class="computer" id="computer"></div>
+
+  <!-- Chair -->
+  <div class="chair" id="chair"></div>
 </div>
 
 <script>
   $('#lamp').on('click', function() {
     $(this).toggleClass('lamp-on');
+  });
+
+  $('#computer').on('click', function() {
+    $(this).toggleClass('screen-on');
+  });
+
+  $('#chair').on('click', function() {
+    $(this).toggleClass('chair-move');
   });
 </script>
 
