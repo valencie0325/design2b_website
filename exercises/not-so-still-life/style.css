@@ -1,77 +1,90 @@
-body {
-	background: #000000;
-}
-
-.canvas {
-	width: 1000px;
-	height: 600px;
-	margin: 100px auto;
-	background: white;
-	position: relative;
-}
-
-.triangle {
-	width: 0;
-	height: 0;
-	border-left: 100px solid transparent;
-	border-right: 100px solid transparent;
-	border-bottom: 200px solid yellow;
-	position: absolute;
-	top: 330px;
-	left: 600px;
-	transform: scale(0.5);
-}
-
-.square {
-	width: 100px;
-	height: 100px;
-	background: red;
-	position: absolute;
-	top: 500px;
-	left: 400px;
-}
-
-.circle {
-	width: 200px;
-	height: 200px;
-	background: pink;
-	border-radius: 200px;
-	position: absolute;
-	top: 160px;
-	left: 600px;
-}
-
-#square2 {
-	background: black;
-	width: 300px;
-	height: 30px;	
-}
-.parallelogram {
-      width: 120px;
-      height: 100px;
-      transform: skew(20deg);
-      background: grey;
-      position: absolute;
-      left: 620px;
-      top: 50px;
+<style>
+    body {
+      background-color: orange;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
     }
- #diamond {
-      width: 0;
-      height: 0;
-      border: 50px solid transparent;
-      border-bottom-color: red;
+
+    .scene {
       position: relative;
-      top: -50px;
-    }
-    #diamond:after {
-      content: '';
+      width: 600px;
+      height: 400px;
+      background-color: #094e5d;
+      border: 2px solid #ccc;
+      border-radius: 0px;
+      
+
+    .table {
       position: absolute;
-      left: -50px;
-      top: 50px;
-      width: 0;
-      height: 0;
-      border: 50px solid transparent;
-      border-top-color: red;
+      bottom: 0;
+      width: 100%;
+      height: 80px;
+      background-color: #a64a09;
+      border-top: 5px solid #8b4513;
     }
+
+    .lamp-base {
+      position: absolute;
+      bottom: 80px;
+      left: 100px;
+      width: 20px;
+      height: 60px;
+      background-color: #444;
+    }
+
+    .lamp-shade {
+      position: absolute;
+      bottom: 140px;
+      left: 85px;
+      width: 60px;
+      height: 40px;
+      background-color: #666;
+      border-radius: 0 0 30px 30px;
+      cursor: pointer;
+      transition: background-color 0.3s, box-shadow 0.3s;
+    }
+
+    .lamp-on {
+      background-color: #ffd700 !important;
+      box-shadow: 0 10px 30px 10px rgba(255, 215, 0, 0.5);
+    }
+
+    .computer {
+      position: absolute;
+      bottom: 120px;
+      left: 250px;
+      width: 80px;
+      height: 60px;
+      background-color: #333;
+      border: 4px solid #222;
+      cursor: pointer;
+      transition: background-color 0.3s, box-shadow 0.3s;
+    }
+
+    .screen-on {
+      background-color: beige;
+      box-shadow: 0 0 20px #00ffcc;
+    }
+
+    .chair {
+      position: absolute;
+      bottom: 0;
+      left: 180px;
+      width: 80px;
+      height: 100px;
+      background-color: #ffd700;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: transform 0.4s ease;
+    }
+
+    .chair-move {
+      transform: translateY(-20px);
+    }
+  </style>
   
   
